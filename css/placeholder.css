@@ -1,0 +1,10 @@
+:root { --obsidian: #171717; --ivory: #f5f1ea; --champagne: #b69b7d; --secondary: #77736d; --serif: "Cormorant Garamond", Georgia, serif; --sans: "DM Sans", Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; display: grid; place-items: center; margin: 0; padding: 1.5rem; background: var(--ivory); color: var(--obsidian); font-family: var(--sans); }
+.placeholder { width: min(100%, 48rem); padding-block: 3rem; }
+.placeholder-brand { display: inline-block; margin-bottom: 4rem; font-size: 1.1rem; font-weight: 700; letter-spacing: .18em; }
+.eyebrow { color: var(--secondary); font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; }
+h1 { max-width: 9em; margin: 1rem 0; font-family: var(--serif); font-size: clamp(3.5rem, 9vw, 7rem); font-weight: 400; line-height: .88; letter-spacing: -.04em; }
+.placeholder > p:not(.eyebrow) { max-width: 34rem; margin-bottom: 2rem; color: var(--secondary); font-size: .9rem; line-height: 1.8; }
+.back-link { display: inline-block; padding-bottom: .4rem; border-bottom: 1px solid var(--champagne); font-size: .72rem; }
+a:focus-visible { outline: 2px solid var(--champagne); outline-offset: 5px; }

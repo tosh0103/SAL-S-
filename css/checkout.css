@@ -1,0 +1,44 @@
+.checkout-page { padding-block: 1rem 2rem; }
+.checkout-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(18rem, .75fr); align-items: start; gap: clamp(2rem, 6vw, 6rem); }
+.checkout-form-panel { padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); background: rgba(255,255,255,.28); }
+.checkout-form-panel h2, .checkout-summary h2 { margin: 0 0 1.2rem; font-family: var(--serif); font-size: 1.9rem; font-weight: 500; }
+.checkout-form { display: grid; gap: 1rem; }
+.fulfillment-fieldset { display: grid; gap: .6rem; margin: 0; padding: 0; border: 0; }
+.fulfillment-fieldset legend { margin-bottom: .15rem; font-size: .65rem; font-weight: 600; }
+.fulfillment-option { display: flex; align-items: flex-start; gap: .65rem; padding: .8rem; border: 1px solid var(--line); background: rgba(255,255,255,.3); cursor: pointer; }
+.fulfillment-option input { margin-top: .2rem; accent-color: var(--obsidian); }
+.fulfillment-option span { display: grid; gap: .2rem; }
+.fulfillment-option strong { font-size: .68rem; font-weight: 600; }
+.fulfillment-option small { color: var(--secondary); font-size: .6rem; line-height: 1.5; }
+.form-field { display: grid; gap: .45rem; }
+.form-field label { font-size: .65rem; font-weight: 600; }
+.optional-label { color: var(--secondary); font-weight: 400; }
+.form-field input, .form-field textarea { width: 100%; min-height: 2.85rem; border: 1px solid var(--line); border-radius: 0; padding: .7rem .75rem; background: rgba(255,255,255,.5); color: var(--obsidian); font: inherit; font-size: .72rem; }
+.form-field textarea { min-height: 6.5rem; resize: vertical; }
+.form-field input:focus, .form-field textarea:focus { outline: 2px solid var(--champagne); outline-offset: 2px; }
+.field-help { margin: 0; color: var(--secondary); font-size: .58rem; line-height: 1.5; }
+.checkout-form .button { justify-self: start; min-width: 14rem; }
+.checkout-summary { padding: 1.25rem; background: #ebe5dc; }
+.checkout-summary-list { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; }
+.checkout-summary-line { display: grid; grid-template-columns: 3.4rem 1fr auto; align-items: center; gap: .7rem; padding-bottom: .8rem; border-bottom: 1px solid var(--line); }
+.checkout-summary-line img { width: 3.4rem; aspect-ratio: .8; object-fit: cover; background: var(--sand); }
+.checkout-summary-line p { margin: 0; font-size: .64rem; line-height: 1.5; }
+.checkout-summary-line p span { display: block; color: var(--secondary); font-size: .58rem; }
+.checkout-summary-line strong { font-size: .62rem; font-weight: 500; white-space: nowrap; }
+.checkout-notice { margin: 0 0 1.15rem; padding: .8rem; border-left: 2px solid var(--champagne); background: rgba(255,255,255,.38); color: #5f5952; font-size: .61rem; line-height: 1.6; }
+.checkout-empty { min-height: 22rem; display: grid; place-content: center; justify-items: start; }
+.checkout-empty h2 { margin: 0 0 .6rem; font-family: var(--serif); font-size: 2.6rem; font-weight: 400; }
+.checkout-empty p { max-width: 29rem; color: var(--secondary); font-size: .75rem; line-height: 1.7; }
+.checkout-empty .button { margin-top: .7rem; }
+.receipt-totals { width: min(100%, 28rem); margin-block: 1rem; padding: .8rem 1rem; background: #ebe5dc; }
+.receipt-totals .summary-row { margin: .35rem 0; }
+.whatsapp-handoff { display: grid; gap: .65rem; width: min(100%, 34rem); margin-block: .5rem 1.25rem; padding: 1rem; border: 1px solid var(--line); background: rgba(255,255,255,.38); }
+.whatsapp-handoff h3 { margin: 0; font-family: var(--serif); font-size: 1.45rem; font-weight: 500; }
+.whatsapp-handoff-status { margin: 0; color: var(--secondary); font-size: .68rem; line-height: 1.6; }
+.whatsapp-handoff label { margin-top: .25rem; font-size: .64rem; font-weight: 600; }
+.whatsapp-handoff textarea { width: 100%; min-height: 12rem; resize: vertical; padding: .7rem; border: 1px solid var(--line); background: rgba(255,255,255,.7); color: var(--obsidian); font: inherit; font-size: .65rem; line-height: 1.55; }
+.whatsapp-handoff .button { justify-self: start; }
+.whatsapp-handoff .checkout-feedback { margin: 0; }
+
+@media (max-width: 850px) { .checkout-layout { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .checkout-form .button { width: 100%; } .checkout-summary { padding: 1rem; } }

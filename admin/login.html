@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1ea" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Administrator sign in — Sal's</title>
+    <link rel="stylesheet" href="../css/admin.css" />
+    <script type="module" src="../js/admin/login.js"></script>
+  </head>
+  <body class="admin-login-page">
+    <main class="login-layout">
+      <a class="login-brand" href="../index.html" aria-label="Sal's storefront home">SAL'S<span>®</span></a>
+      <section class="login-panel" aria-labelledby="login-title">
+        <p class="admin-eyebrow">Private store access</p>
+        <h1 id="login-title">Welcome <em>back.</em></h1>
+        <p class="login-intro">Sign in with your authorized store administrator account.</p>
+        <form id="admin-login-form" class="admin-form" novalidate>
+          <label class="admin-field"><span>Email address</span><input name="email" type="email" autocomplete="username" required maxlength="254" /></label>
+          <label class="admin-field"><span>Password</span><input name="password" type="password" autocomplete="current-password" required /></label>
+          <button class="admin-button admin-button-dark" type="submit" id="admin-login-submit">Sign in <span aria-hidden="true">↗</span></button>
+          <p class="admin-feedback" id="admin-login-feedback" role="status" aria-live="polite"></p>
+        </form>
+        <a class="login-return" href="../index.html">Return to the storefront</a>
+      </section>
+      <p class="login-footer">SAL'S · STORE ADMINISTRATION</p>
+    </main>
+  </body>
+</html>
